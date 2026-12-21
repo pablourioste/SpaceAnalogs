@@ -1,5 +1,11 @@
 # 🌍🌕🔴 Earth Analogs for Moon & Mars — NASA Space Apps 2026
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-data%20pipeline-3776AB?logo=python&logoColor=white)
+![CesiumJS](https://img.shields.io/badge/CesiumJS-three.js-informational)
+![NASA Space Apps 2026](https://img.shields.io/badge/NASA%20Space%20Apps-2026-0B3D91)
+
 **Click any point of Mars or the Moon and find the places on Earth that physically resemble it**, with
 the reasons: every variable, its value on both sides and where each number comes from.
 
@@ -37,8 +43,8 @@ Needs [Git](https://git-scm.com/downloads) and [Node.js 20 or newer](https://nod
 server, no Python.
 
 ```bash
-git clone https://github.com/pablourioste/SpaceAppsNASA.git
-cd SpaceAppsNASA/app
+git clone https://github.com/pablourioste/SpaceAnalogs.git
+cd SpaceAnalogs/app
 npm install
 npm run dev
 ```
@@ -161,8 +167,8 @@ installing so the commands are found. You also need a recent Chrome, Edge or Fir
 **2. Download the project:**
 
 ```bash
-git clone https://github.com/pablourioste/SpaceAppsNASA.git
-cd SpaceAppsNASA/app
+git clone https://github.com/pablourioste/SpaceAnalogs.git
+cd SpaceAnalogs/app
 ```
 
 (No Git? On the GitHub page: **Code → Download ZIP**, unzip it, and open a terminal in the `app` folder.)
@@ -227,7 +233,7 @@ Guides: [`scripts/README.md`](scripts/README.md) (every script),
 ## Repository map
 
 ```
-SpaceAppsNASA/
+SpaceAnalogs/
 ├── README.md                ← you are here
 ├── ROADMAP.md               task list, with what was done and how it was checked
 ├── CREDITS.md, LICENSE      data / imagery / library credits and the code licence
@@ -287,7 +293,7 @@ Folder and key names in Spanish are kept on purpose (renaming them would touch t
 ## Pitch
 
 The 7-slide pitch (PowerPoint, 127 MB) is attached to the GitHub release `pitch`:
-[download `Earth_Analog_Presentation.pptx`](https://github.com/pablourioste/SpaceAppsNASA/releases/download/pitch/Earth_Analog_Presentation.pptx).
+[download `Earth_Analog_Presentation.pptx`](https://github.com/pablourioste/SpaceAnalogs/releases/download/pitch/Earth_Analog_Presentation.pptx).
 
 ## Next steps
 
@@ -303,6 +309,6 @@ result. No data or images are AI-generated. Details: [`docs/AI_USAGE.md`](docs/A
 
 ## Licence and credits
 
-Code: [MIT](LICENSE). Data, imagery, the 3D model and the libraries keep their own licences and credits:
+Code: [MIT](LICENSE) (copyright Pablo Urioste and the Earth Analogs team, 2026). Data, imagery, the 3D model and the libraries keep their own licences and credits:
 see [`CREDITS.md`](CREDITS.md). The Sentinel-2 cloudless imagery (EOX) is CC BY 4.0 and must be credited.
 This project uses public NASA data but is not endorsed by NASA.
