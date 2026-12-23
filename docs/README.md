@@ -10,6 +10,7 @@ kept because they show how each decision was reached.
 |---|---|---|---|
 | 1 | [`../README.md`](../README.md) | What the project is and how to run it | 3 min |
 | 1b | [`USER_GUIDE.md`](USER_GUIDE.md) | Install, start and use the app, control by control, with screenshots | 8 min |
+| 1c | [`INSTALLATION.md`](INSTALLATION.md) | Installation step by step, troubleshooting, rebuilding the data, repository map | 6 min |
 | 2 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | How the repository works: the three stages (data → web data → app), what happens on a click, how the folders fit together, glossary | 10 min |
 | 3 | [`METHODOLOGY.md`](METHODOLOGY.md) | The mathematics: the hexagonal grid, how each variable is computed from the raw data, the analog index, the ranking, the rover planner and the route replica | 25 min |
 | 4 | [`DATA_SOURCES.md`](DATA_SOURCES.md) | Every dataset: mission, product, resolution, period, what it feeds, where it was downloaded from and how to cite it | 10 min |

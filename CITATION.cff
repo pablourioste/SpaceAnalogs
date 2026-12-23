@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Earth Analogs for the Moon and Mars"
+type: software
+authors:
+  - family-names: "Solà"
+    given-names: "Adrià"
+  - family-names: "Urioste"
+    given-names: "Pablo"
+  - family-names: "Esquerda"
+    given-names: "Martí"
+  - family-names: "Raya"
+    given-names: "Angel"
+  - family-names: "Antich"
+    given-names: "Marc"
+  - family-names: "Paris"
+    given-names: "Miquel"
+repository-code: "https://github.com/pablourioste/SpaceAnalogs"
+license: MIT
+date-released: "2026-11-15"
+keywords:
+  - planetary analogs
+  - Mars
+  - Moon
+  - NASA Space Apps
